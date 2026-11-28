@@ -10,47 +10,42 @@ Systems Engineer and M.Sc. student in IT for Data Analytics. I've spent 3+ years
 
 ---
 
-### Tech Stack
+## Tech Stack
 
-**Languages**
-<br>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+### Languages
+![Java](https://img.shields.io/badge/Java-F9B7D6?style=for-the-badge&logo=openjdk&logoColor=5B4688)
+![Python](https://img.shields.io/badge/Python-D4B8F5?style=for-the-badge&logo=python&logoColor=5B4688)
+![R](https://img.shields.io/badge/R-B8A4E3?style=for-the-badge&logo=r&logoColor=5B4688)
+![JavaScript](https://img.shields.io/badge/JavaScript-ADBEF7?style=for-the-badge&logo=javascript&logoColor=5B4688)
+![TypeScript](https://img.shields.io/badge/TypeScript-A8DDF0?style=for-the-badge&logo=typescript&logoColor=5B4688)
+![SQL](https://img.shields.io/badge/SQL-FBE3A9?style=for-the-badge&logo=mysql&logoColor=5B4688)
 
-**Testing & Automation**
-<br>
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-<img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
-<img src="https://img.shields.io/badge/Karate-000000?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" />
+### Testing & Automation
+![Selenium](https://img.shields.io/badge/Selenium-F9B7D6?style=for-the-badge&logo=selenium&logoColor=5B4688)
+![Playwright](https://img.shields.io/badge/Playwright-D4B8F5?style=for-the-badge)
+![Cypress](https://img.shields.io/badge/Cypress-B8A4E3?style=for-the-badge&logo=cypress&logoColor=5B4688)
+![JUnit5](https://img.shields.io/badge/JUnit5-ADBEF7?style=for-the-badge&logo=junit5&logoColor=5B4688)
+![Karate](https://img.shields.io/badge/Karate-A8DDF0?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FBE3A9?style=for-the-badge&logo=postman&logoColor=5B4688)
+![JMeter](https://img.shields.io/badge/JMeter-F9C6B6?style=for-the-badge&logo=apachejmeter&logoColor=5B4688)
 
-**Data & Databases**
-<br>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black" />
-<img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+### Data & Databases
+![Jupyter](https://img.shields.io/badge/Jupyter-F9B7D6?style=for-the-badge&logo=jupyter&logoColor=5B4688)
+![Power BI](https://img.shields.io/badge/Power_BI-D4B8F5?style=for-the-badge)
+![RStudio](https://img.shields.io/badge/RStudio-B8A4E3?style=for-the-badge&logo=rstudioide&logoColor=5B4688)
+![MySQL](https://img.shields.io/badge/MySQL-ADBEF7?style=for-the-badge&logo=mysql&logoColor=5B4688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-A8DDF0?style=for-the-badge&logo=postgresql&logoColor=5B4688)
 
-**Web, Tools & CI/CD**
-<br>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-
+### Web, Tools & CI/CD
+![HTML5](https://img.shields.io/badge/HTML5-F9B7D6?style=for-the-badge&logo=html5&logoColor=5B4688)
+![CSS3](https://img.shields.io/badge/CSS3-D4B8F5?style=for-the-badge)
+![Angular](https://img.shields.io/badge/Angular-B8A4E3?style=for-the-badge&logo=angular&logoColor=5B4688)
+![Flask](https://img.shields.io/badge/Flask-ADBEF7?style=for-the-badge&logo=flask&logoColor=5B4688)
+![Git](https://img.shields.io/badge/Git-A8DDF0?style=for-the-badge&logo=git&logoColor=5B4688)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-FBE3A9?style=for-the-badge&logo=githubactions&logoColor=5B4688)
+![Maven](https://img.shields.io/badge/Maven-F9C6B6?style=for-the-badge&logo=apachemaven&logoColor=5B4688)
+![Azure](https://img.shields.io/badge/Azure-F9B7D6?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-D4B8F5?style=for-the-badge&logo=jira&logoColor=5B4688)
 ---
 
 ### Featured Projects

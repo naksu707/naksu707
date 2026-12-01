@@ -75,9 +75,10 @@ Systems Engineer and M.Sc. student in IT for Data Analytics. I've spent 3+ years
 
 ### GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naksu707&show_icons=true&theme=transparent&hide_border=true&cache_seconds=86400" />
-</p>
+<p align="center"> 
+  <img height="165" src="profile/stats.svg" /> 
+  <img height="165" src="profile/top-langs.svg" /> 
+</p> 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=naksu707&theme=transparent&hide_border=true" />
 </p>
